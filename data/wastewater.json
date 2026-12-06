@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:57:00.007988+00:00",
+  "generatedAt": "2026-12-06T21:58:20.581517+00:00",
   "source": {
     "name": "CDC Wastewater Viral Activity Level for SARS-CoV-2, Influenza A and RSV",
     "datasetId": "atcp-73re",
@@ -9,7 +9,7 @@
   },
   "filters": {
     "state": "California",
-    "fromWeek": "2025-10-31",
+    "fromWeek": "2025-11-01",
     "pathogens": [
       "Influenza A virus",
       "RSV",
